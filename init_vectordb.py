@@ -30,6 +30,7 @@ print(f"청킹 결과: {len(chunks)}개 청크")
 VECTOR_DB_URL = os.getenv("VECTOR_DB_URL")
 
 if VECTOR_DB_URL:
+    print("vectordb")
     from langchain_postgres import PGVector
 
     vectorstore = PGVector(
